@@ -9,9 +9,9 @@ I build full-stack web apps and AI-powered backends — from FastAPI + Gemini ag
 [![GitHub](https://img.shields.io/badge/GitHub-mo420563--cmyk-181717?style=flat&logo=github)](https://github.com/mo420563-cmyk)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/mo420563-cmyk/SmartDoc_AI)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://github.com/mo420563-cmyk/SmartDoc_AI)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://github.com/mo420563-cmyk/Extra-Top)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)](https://github.com/mo420563-cmyk/Extra-Top)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-omar-74b41b285/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://github.com/mo420563-cmyk/Revo-Cafee-n1)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)](https://extra-top.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-omar-ai/)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/share/1Q6yzr3gom/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mohamed.omar.72/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat&logo=vercel&logoColor=white)](https://mohamed-omar-portfolio-two.vercel.app)
@@ -33,7 +33,7 @@ I build full-stack web apps and AI-powered backends — from FastAPI + Gemini ag
 | Project | What it is | Tech | Live |
 |---|---|---|---|
 | [**SmartDoc_AI**](https://github.com/mo420563-cmyk/SmartDoc_AI) ⭐ **Favorite** | FastAPI document backend with Gemini analysis and a controlled read-only AI agent — ITI capstone | Python, FastAPI, Gemini, SQLite, Alembic | API — see README |
-| [**Extra-Top**](https://github.com/mo420563-cmyk/Extra-Top) ⭐ **Favorite** | Restaurant website with live menu, ordering and admin | Node.js, SQLite, JavaScript | [extra-top.vercel.app](https://extra-top.vercel.app) |
+| [**Extra-Top**](https://extra-top.vercel.app) ⭐ **Favorite** | Restaurant website with live menu, ordering and admin | Node.js, SQLite, JavaScript | [extra-top.vercel.app](https://extra-top.vercel.app) |
 | [**Revo-Cafee-n1**](https://github.com/mo420563-cmyk/Revo-Cafee-n1) ⭐ **Favorite** | Responsive café website — menu, products, about & contact | HTML, CSS, JavaScript | [revo-cafee-n1.vercel.app](https://revo-cafee-n1.vercel.app) |
 | [**Fruit-Shop**](https://github.com/mo420563-cmyk/Fruit-Shop) | Fresh fruit store website | HTML, CSS, JavaScript | [fruit-shop-teal.vercel.app](https://fruit-shop-teal.vercel.app) |
 | [**MAVREK**](https://mavrek-site2.vercel.app) | Live fashion e-commerce store | Full-stack, Vercel | [mavrek-site2.vercel.app](https://mavrek-site2.vercel.app) |
@@ -80,6 +80,6 @@ I build full-stack web apps and AI-powered backends — from FastAPI + Gemini ag
 - 📧 **Email:** mo420563@gmail.com
 - 💻 **GitHub:** [github.com/mo420563-cmyk](https://github.com/mo420563-cmyk)
 - 🌐 **Portfolio:** [mohamed-omar-portfolio-two.vercel.app](https://mohamed-omar-portfolio-two.vercel.app)
-- 🔗 **LinkedIn:** [linkedin.com/in/mohamed-omar-74b41b285](https://www.linkedin.com/in/mohamed-omar-74b41b285/)
+- 🔗 **LinkedIn:** [linkedin.com/in/mohamed-omar-ai](https://www.linkedin.com/in/mohamed-omar-ai/)
 - 📘 **Facebook:** [facebook.com/share/1Q6yzr3gom](https://www.facebook.com/share/1Q6yzr3gom/)
 - 📸 **Instagram:** [instagram.com/mohamed.omar.72](https://www.instagram.com/mohamed.omar.72/)
